@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="#">
+        <fieldset>
+            <legend>Personal information</legend>
+            <p>
+                <label for="name"> Name* </label>
+                <br>
+                <input type="text" id="name" required>
+            </p>
+            <p>
+                <label for="email"> Email* </label>
+                <br>
+                <input type="email" id="name" required>
+            </p>
+            <p>
+                <label for="age"> Age </label>
+                <br>
+                <input type="number" id="age" min="1"max> 
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>Message</legend>
+            <p>
+                <label for="message">Enter your message here*</label>
+                <br>
+                <textarea id="message" required></textarea> 
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>Preferances</legend>
+            <p>
+                <label for="topic">Topic</label>
+                <br>
+                <select id="topic">
+                    <option value="item1">General</option>
+                    <option value="item2">Support</option>
+                    <option value="item3">Feedback</option>
+                </select>
+            </p>
+            <p>Contact methond </p>
+            <p>
+                <label for="contact-email"> Email </label>
+                <input type="radio" id="contact-email" > 
+                <label for="contact-phone"> Phone </label>
+                <input type="radio" id="contact-phone" > 
+            </p>
+        </fieldset>    
+        <p>
+            <button type="submit">Submit Form</button>
+        </p>
+        </fieldset>
+    </form>
+</body>
+</html>
